@@ -4,6 +4,8 @@ import Products from "../../components/sections/Products/Products";
 import WhyChooseUs from "../../components/sections/WhyChooseUs/WhyChooseUs";
 import Brands from "../../components/sections/Brands/Brands";
 import About from "../../components/sections/About/About";
+import Contact from "../../components/sections/Contact/Contact";
+import Footer from "../../components/sections/Footer/Footer";
 function Home() {
   return (
     <PageLayout>
@@ -12,6 +14,8 @@ function Home() {
       <WhyChooseUs />
       <Brands />
       <About />
+      <Contact />
+      <Footer />
     </PageLayout>
   );
 }
