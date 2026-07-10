@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 type ProductCategoryCardProps = {
   title: string;
   description: string;
@@ -7,6 +9,12 @@ function ProductCategoryCard({
   title,
   description,
 }: ProductCategoryCardProps) {
+
+  const slug = title
+    .toLowerCase()
+    .replace(/&/g, "")
+    .replace(/\s+/g, "-");
+
   return (
     <div className="group rounded-2xl border border-gray-200 bg-white p-8 shadow-md transition-all duration-300 hover:-translate-y-2 hover:border-[#0B3C6D] hover:shadow-xl">
 
@@ -30,9 +38,12 @@ function ProductCategoryCard({
       </p>
 
       {/* Button */}
-      <button className="mt-6 rounded-lg bg-[#0B3C6D] px-6 py-3 font-semibold text-white transition hover:bg-blue-700">
+      <Link
+        to={`/products/${slug}`}
+        className="mt-6 inline-block rounded-lg bg-[#0B3C6D] px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
+      >
         View Products
-      </button>
+      </Link>
 
     </div>
   );
