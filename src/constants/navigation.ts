@@ -8,10 +8,6 @@ export const navigation = [
     path: "/products",
   },
   {
-    label: "Brands",
-    path: "/brands",
-  },
-  {
     label: "About",
     path: "/about",
   },

@@ -13,7 +13,7 @@ export const footerData = {
   productCategories: [
     "Cement",
     "Paints",
-    "Electrical",
+    "Sanitary and tiles",
     "Plumbing",
   ],
 

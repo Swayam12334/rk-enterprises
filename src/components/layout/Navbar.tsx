@@ -1,27 +1,38 @@
+import { NavLink } from "react-router-dom";
 import { navigation } from "../../constants/navigation";
 
 function Navbar() {
   return (
-    <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
-        <h2 className="text-2xl font-bold text-blue-700">
+        {/* Logo */}
+        <NavLink
+          to="/"
+          className="text-2xl font-bold text-blue-700"
+        >
           RK Enterprises
-        </h2>
+        </NavLink>
 
-        <nav className="hidden md:flex gap-8">
+        {/* Navigation */}
+        <nav className="hidden gap-8 md:flex">
           {navigation.map((item) => (
-            <a
+            <NavLink
               key={item.path}
-              href={item.path}
-              className="text-slate-700 hover:text-blue-700 transition"
+              to={item.path}
+              className={({ isActive }) =>
+                isActive
+                  ? "font-semibold text-blue-700 border-b-2 border-blue-700 pb-1"
+                  : "text-slate-700 transition hover:text-blue-700"
+              }
             >
               {item.label}
-            </a>
+            </NavLink>
           ))}
         </nav>
 
-        <button className="bg-blue-700 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition">
+        {/* Call Button */}
+        <button className="rounded-lg bg-blue-700 px-5 py-2 text-white transition hover:bg-blue-800">
           Call Now
         </button>
 

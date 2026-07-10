@@ -15,7 +15,6 @@ function Home() {
       <Brands />
       <About />
       <Contact />
-      <Footer />
     </PageLayout>
   );
 }

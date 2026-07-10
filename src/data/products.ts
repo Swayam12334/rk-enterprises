@@ -18,11 +18,10 @@ export const products = [
     image: "/images/products/plumbing.jpg",
   },
   {
-    id: 4,
-    title: "Electrical",
-    description: "Switches, wires, lights and electrical accessories.",
-    image: "/images/products/electrical.jpg",
-  },
+  id: 4,
+  title: "Sanitary & Tiles",
+  description: "Premium sanitaryware, floor tiles, wall tiles and bathroom solutions.",
+},
   {
     id: 5,
     title: "Bathroom Fittings",

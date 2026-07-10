@@ -25,10 +25,10 @@ export const brands = [
   },
   {
     id: 7,
-    name: "Havells",
+    name: "Kajaria",
   },
   {
     id: 8,
-    name: "Anchor",
+    name: "Cera",
   },
 ];
