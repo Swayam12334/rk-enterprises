@@ -1,9 +1,16 @@
+import { Link } from "react-router-dom";
+
 type ProductCardProps = {
   title: string;
   description: string;
+  slug: string;
 };
 
-function ProductCard({ title, description }: ProductCardProps) {
+function ProductCard({
+  title,
+  description,
+  slug,
+}: ProductCardProps) {
   return (
     <div className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
 
@@ -25,9 +32,12 @@ function ProductCard({ title, description }: ProductCardProps) {
       </p>
 
       {/* Button */}
-      <button className="mt-6 rounded-lg bg-[#0B3C6D] px-5 py-3 font-semibold text-white transition hover:bg-[#155A9C]">
+      <Link
+        to={`/products/${slug}`}
+        className="mt-6 inline-block rounded-lg bg-[#0B3C6D] px-5 py-3 font-semibold text-white transition hover:bg-[#155A9C]"
+      >
         View Products →
-      </button>
+      </Link>
 
     </div>
   );

@@ -3,18 +3,14 @@ import { Link } from "react-router-dom";
 type ProductCategoryCardProps = {
   title: string;
   description: string;
+  slug: string;
 };
 
 function ProductCategoryCard({
   title,
   description,
+  slug,
 }: ProductCategoryCardProps) {
-
-  const slug = title
-    .toLowerCase()
-    .replace(/&/g, "")
-    .replace(/\s+/g, "-");
-
   return (
     <div className="group rounded-2xl border border-gray-200 bg-white p-8 shadow-md transition-all duration-300 hover:-translate-y-2 hover:border-[#0B3C6D] hover:shadow-xl">
 

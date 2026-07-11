@@ -21,8 +21,8 @@ function Products() {
 
           <p className="mt-4 text-lg text-gray-600">
             We offer a wide range of high-quality construction materials,
-            plumbing products, electrical accessories, paints, tools and
-            hardware solutions for homes, offices and commercial projects.
+            plumbing products, paints, sanitaryware, tiles, bathroom fittings
+            and hardware solutions for homes, offices and commercial projects.
           </p>
 
         </div>
@@ -35,6 +35,7 @@ function Products() {
               key={product.id}
               title={product.title}
               description={product.description}
+              slug={product.slug}
             />
           ))}
 
